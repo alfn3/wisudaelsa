@@ -1,0 +1,135 @@
+/* Styling Dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #0a0f2c;
+    color: #e0e0e0;
+    overflow-x: hidden;
+}
+
+/* Canvas untuk Animasi Bunga Latar Belakang */
+#background-canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1; /* Posisikan di belakang semua konten */
+}
+
+/* Styling Section */
+.panel {
+    height: 100vh;
+    width: 100%;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    padding: 0 2rem;
+    position: relative;
+}
+
+.content {
+    max-width: 800px;
+    position: relative;
+    z-index: 1; /* Pastikan konten di atas canvas */
+}
+
+h1 {
+    font-size: 3.3rem;
+    font-weight: 600;
+    color: #fca311;
+    margin-bottom: 0.5rem;
+}
+
+h2 {
+    font-size: 2.5rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+h3 {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+p {
+    font-size: 1.2rem;
+    font-weight: 300;
+    line-height: 1.6;
+}
+
+/* Menyembunyikan elemen untuk animasi masuk */
+.title, .subtitle {
+    opacity: 0;
+    transform: translateY(30px);
+}
+
+/* [BARU] Styling untuk Ikon Musik */
+#music-icon {
+    position: fixed;
+    top: 25px;
+    right: 25px;
+    z-index: 998;
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(5px);
+    padding: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+#music-icon:hover {
+    transform: scale(1.1);
+}
+#music-icon svg {
+    stroke: #fca311;
+    display: block;
+}
+
+/* ... semua style lama tetap ada ... */
+
+/* [BARU] Styling untuk Overlay Pembuka */
+#entry-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #1a1a2e; /* Sama dengan background body */
+    z-index: 1000; /* Pastikan berada di paling depan */
+    display: grid;
+    place-items: center;
+    text-align: center;
+    color: #e0e0e0;
+}
+
+.overlay-content p {
+    font-size: 1.2rem;
+}
+
+.overlay-content h2 {
+    font-size: 2.5rem;
+    color: #fca311; /* Warna aksen emas */
+    margin-bottom: 2rem;
+}
+
+#entry-button {
+    background-color: #fca311;
+    color: #1a1a2e;
+    border: none;
+    padding: 12px 24px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#entry-button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(252, 163, 17, 0.5);
+}
